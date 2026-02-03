@@ -1,0 +1,6 @@
+export * from './pages/estudiante-page'
+export * from './pages/malla-curricular-page'
+export * from './pages/materia-caso-especial-page'
+export * from './reports/boleta-inscripcion-report'
+export * from './reports/carta-report'
+export * from './reports/malla-curricular-report'

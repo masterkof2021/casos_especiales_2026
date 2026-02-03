@@ -1,0 +1,7 @@
+export * from './data'
+export * from './carrera'
+export * from './config'
+export * from './estudiante'
+export * from './facultad'
+export * from './malla-curricular'
+export * from './materia-caso-especial'

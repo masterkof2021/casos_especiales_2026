@@ -1,0 +1,83 @@
+:root {
+  --color-noinscrita: white;
+  --color-aprobada: rgb(245, 245, 113);
+  --color-inscrita: rgb(163, 243, 163);
+  --color-casospecial: rgb(252, 172, 172);
+}
+
+.card-materia {
+  max-width: 150px;
+  min-width: 110px;
+  max-height: 100px;
+  min-height: 80px;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  margin-left: 4px;
+  margin-right: 4px;
+  display: inline-block !important;
+  padding-left: 1px;
+  padding-right: 1px;
+  cursor: pointer;
+}
+
+.card-materia-title {
+  font-size: 0.90rem;
+  font-stretch: ultra-condensed;
+}
+
+.card-materia-reporte {
+  margin: 2px;
+  display: inline-block !important;
+  padding: 1px;
+  print-color-adjust: exact;
+}
+
+.card-materia-reporte-5 {
+  max-width: 140px;
+  min-width: 120px;
+  max-height: 100px;
+  min-height: 80px;
+}
+
+.card-materia-reporte-7 {
+  max-width: 100px;
+  min-width: 90px;
+  max-height: 100px;
+  min-height: 80px;
+}
+
+.card-materia-title-reporte {
+  font-size: 0.75rem;
+  font-stretch: ultra-condensed;
+}
+
+.card-background-noinscrita {
+  background-color: var(--color-noinscrita);
+  print-color-adjust: exact;
+}
+
+.card-background-aprobada {
+  color: black;
+  background-color: var(--color-aprobada);
+  print-color-adjust: exact;
+}
+
+.card-background-casoespecial {
+  color: black;
+  background-color: var(--color-casospecial);
+  print-color-adjust: exact;
+}
+
+.card-background-inscrita {
+  color: black;
+  background-color: var(--color-inscrita);
+  print-color-adjust: exact;
+}
+
+.print-color {
+  print-color-adjust: exact;
+}
+
+.cursorpointer {
+  cursor: pointer;
+}
